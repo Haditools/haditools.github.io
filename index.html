@@ -299,6 +299,8 @@
     </section>
 
     <!-- TUTORIALS -->
+  
+    <!-- TUTORIALS -->
     <section class="section" id="tutorials">
       <div class="section-heading">
         <p class="eyebrow" data-en="TUTORIALS & VIDEOS" data-fa="آموزش‌ها و ویدئوها">
@@ -316,16 +318,36 @@
         </p>
       </div>
 
-      <div style="max-width:850px;margin:0 auto;aspect-ratio:16/9;">
-        <iframe
-          src="https://www.youtube.com/embed/rcD8_W1qcUQ"
-          title="HadiTools Coordinate Tables Tutorial"
-          style="width:100%;height:100%;border:0;border-radius:12px;"
-          loading="lazy"
-          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-          referrerpolicy="strict-origin-when-cross-origin"
-          allowfullscreen>
-        </iframe>
+      <!-- Direct Video -->
+      <div style="max-width:850px;margin:0 auto 24px;">
+        <h3 data-en="Watch directly on our website"
+            data-fa="تماشای مستقیم در وب‌سایت">
+          Watch directly on our website
+        </h3>
+
+        <div style="aspect-ratio:16/9;">
+          <video
+            controls
+            preload="metadata"
+            playsinline
+            style="width:100%;height:100%;border-radius:12px;background:#000;">
+            <source src="assets/haditools-tutorial.mp4" type="video/mp4">
+            Your browser does not support HTML5 video.
+          </video>
+        </div>
+      </div>
+
+      <!-- YouTube Alternative -->
+      <div style="text-align:center;margin:24px auto;">
+        <a
+          href="https://youtu.be/rcD8_W1qcUQ"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="primary-button"
+          data-en="Watch on YouTube"
+          data-fa="تماشا در YouTube">
+          Watch on YouTube
+        </a>
       </div>
     </section>
 
